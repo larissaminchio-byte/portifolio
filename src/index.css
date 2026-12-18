@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:ital,wght@0,300..900;1,300&display=swap');
+@import 'tailwindcss';
+
+@font-face {
+  font-family: 'DM Serif Display:Italic';
+  src: url('https://static.figma.com/font/DMSerifDisplay-Italic_2') format('woff2');
+  font-style: italic;
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: 'DM Serif Display:Regular';
+  src: url('https://static.figma.com/font/DMSerifDisplay-Regular_2') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: 'Inter:Bold';
+  src: url('https://static.figma.com/font/Inter_1') format('woff2');
+  font-style: normal;
+  font-weight: 700;
+}
+
+@font-face {
+  font-family: 'Inter:Medium';
+  src: url('https://static.figma.com/font/Inter_1') format('woff2');
+  font-style: normal;
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: 'Inter:Regular';
+  src: url('https://static.figma.com/font/Inter_1') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: 'Inter:Semi Bold';
+  src: url('https://static.figma.com/font/Inter_1') format('woff2');
+  font-style: normal;
+  font-weight: 600;
+}
+
+@theme static {
+  --font-display: 'DM Serif Display', serif;
+  --font-sans: 'Inter', sans-serif;
+
+  --color-background: #F7F6F4;
+  --color-foreground: #1A1A1A;
+  --color-card: #FFFFFF;
+  --color-card-foreground: #1A1A1A;
+  --color-muted: #F0EEEb;
+  --color-muted-foreground: #6B6B6B;
+  --color-border: #E3E0DB;
+  --color-accent: #6D28D9;
+  --color-accent-light: #EDE9FE;
+  --color-accent-foreground: #FFFFFF;
+
+  --color-brand-night: #1C171F;
+  --color-brand-panel: #2A2230;
+  --color-brand-raised: #372A3D;
+  --color-brand-line: #58445F;
+  --color-brand-ink: #FBF3F8;
+  --color-brand-muted: #DAD0DD;
+  --color-brand-accent: #EEBCDA;
+  --color-brand-hover: #F7D5E9;
+  --color-brand-paper: #FAF5F8;
+  --color-brand-paper-line: #E3D5E1;
+  --color-brand-wine: #783B68;
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --animate-portfolio-strip: portfolio-strip 32s linear infinite;
+
+  @keyframes portfolio-strip {
+    to { transform: translateX(-50%); }
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: #F7F6F4;
+  color: #1A1A1A;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+:focus-visible {
+  outline: 2px solid #6D28D9;
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #C4C0B8;
+  border-radius: 3px;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+:root:hover ::-webkit-scrollbar-thumb {
+  opacity: 1;
+}
+
+/* Typography scale */
+.type-display {
+  font-family: 'DM Serif Display', serif;
+}
+
+/* Smooth transitions globally */
+a, button {
+  transition: all 0.18s ease;
+}
